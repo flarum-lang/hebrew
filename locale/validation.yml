@@ -16,6 +16,8 @@ validation:
   boolean: 'שדה התכונה :attribute חייב להיות אמת או שקר.'
   distinct: 'התכונה :attribute field has a duplicate value.'
   exists: 'The selected :attribute is invalid.'
+  file_too_large: 'ה:attribute גדול מדי.'
+  file_upload_failed: 'העלאת :attribute נכשלה.'
   filled: 'התכונה :attribute field must have a value.'
   in: 'The selected :attribute is invalid.'
   not_in: 'התכונה הבנחרת :attribute שגויה.'
