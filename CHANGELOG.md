@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+3.0.11 (2026-12-12)
+-------------------
+
+**Added support for new extensions**:
+
+* [`flarum/bbcode`](https://github.com/flarum/bbcode) (100% complete)
+
+
+All changes: [3.0.10...3.0.11](https://github.com/flarum-lang/hebrew/compare/3.0.10...3.0.11).
+
+
 3.0.10 (2026-12-06)
 -------------------
 
