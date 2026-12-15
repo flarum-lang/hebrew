@@ -121,6 +121,19 @@ core:
           weeks: שבועות
           years: שנים
       title: מתקדם
+    announcements:
+      about: 'חדשות והכרזות אחרונות שנמשכות מהקהילה הרשמית של Flarum ב-discuss.flarum.org.'
+      comments_label: '{count, plural, one {תגובה #} other {# תגובות}}'
+      description: 'חדשות ועדכונים אחרונים מצוות Flarum.'
+      empty: 'לא נמצאו הכרזות.'
+      hide: 'הסתר הכרזות'
+      load_error: 'לא ניתן היה לטעון את ההכרזות. אנא נסה שוב מאוחר יותר.'
+      read_more: 'קרא עוד'
+      refresh: 'רענן הכרזות'
+      retry: 'נסה שוב'
+      show: 'הצג הכרזות'
+      title: הכרזות
+      view_all: 'צפה בהכול ב-discuss.flarum.org'
     appearance:
       allow_user_color_scheme_label: 'אפשר למשתמשים לבחור ערכת צבעים משלהם'
       app_icon_background_help: 'ממלא את החלקים השקופים של סמל האפליקציה במכשירי אייפון ואייפד, את המרווח סביבו באנדרואיד ואת מסך הפתיחה.'
@@ -181,6 +194,10 @@ core:
       title: תצורה
     basics:
       abandoned_extensions_heading: 'הרחבות נטושות'
+      abandoned_extensions_notify_admins_label: 'שלח אימייל למנהלים כאשר מתגלה הרחבה נטושה חדשה במהלך הבדיקה השבועית'
+      abandoned_extensions_sync_button: 'בדוק כעת'
+      abandoned_extensions_sync_error: 'טעינת רשימת ההרחבות הנטושות נכשלה. אנא נסה שוב מאוחר יותר.'
+      abandoned_extensions_sync_success: 'רשימת ההרחבות הנטושות עודכנה. נמצאו {count} הרחבות מותקנות תואמות.'
       abandoned_extensions_text: 'Flarum מתחזקת <a>רשימה קהילתית של הרחבות נטושות</a>. כאשר הרחבה מותקנת מופיעה ברשימה, היא תסומן בלוח הניהול.'
       all_discussions_label: '=> core.ref.all_discussions'
       avatar_driver_heading: 'תמונת פרופיל של משתמש'
@@ -195,10 +212,33 @@ core:
       display_name_text: 'בחירת driver שישומש להצגת שמות להצגה. ברירת המחדל, יוצג שם משתמש.'
       forum_description_heading: 'תיאור הפורום'
       forum_description_text: 'הכנס משפט קצר או שניים המתארים את הפורום שלך. זה יופיע בתג ה-meta ויוצג במנועי חיפוש.'
+      forum_short_name_heading: 'שם קצר'
+      forum_short_name_text: 'עד 16 תווים, משמש במקומות שבהם כותרת הפורום לא נכנסת: מתחת לסמל הפורום במסך הבית של הטלפון, וכאשר מישהו מוסיף את הפורום כמנוע חיפוש בדפדפן. ללא שם קצר, תיעשה שימוש בכותרת הפורום, כשהיא מקוצרת במילה שלמה אם היא ארוכה מדי.'
       forum_title_heading: 'כותרת פורום'
       home_page_heading: 'דף בית'
       home_page_text: 'בחר את העמוד אותו משתמשים יראו ראשונים כשהם נכנסים לפורום שלך. אם מוכנס ערך מותאם אישית, השתמש בנתיב יחסי לשורש הפרוום.'
+      sections:
+        extensions:
+          description: 'עקוב אחר הרחבות שיוצריהן הפסיקו לתחזק אותן.'
+          label: הרחבות
+        forum:
+          description: 'כיצד הפורום שלך נקרא ומתואר למבקרים ולמנועי חיפוש.'
+          label: פורום
+        home:
+          description: 'מה שמבקרים רואים כשהם מגיעים לראשונה.'
+          label: 'דף הבית'
+        language:
+          description: 'השפה שבה הפורום שלך מוצג.'
+          label: שפה
+        members:
+          description: 'כיצד חברים נקראים ומוצגים ברחבי הפורום.'
+          label: חברים
+        urls:
+          description: 'כיצד נכתבים קישורים לדיונים ולפרופילים.'
+          label: קישורים
       show_language_selector_label: 'הצג את כפתור החלפת השפה'
+      show_post_source_label: 'הצג כיצד פורסמו תגובות'
+      show_post_source_text: 'מוסיף שורה קטנה "באמצעות …" ליד מחבר התגובות שפורסמו דרך ה-API או אפליקציה מחוברת, ומאפשר סינון לפי מקור בחיפוש תגובות.'
       slug_driver_heading: 'מיקום(slug) של Driver: {model}'
       slug_driver_options:
         discussions:
@@ -223,10 +263,33 @@ core:
       username_placeholder: '=> core.ref.username'
     dashboard:
       clear_cache_button: 'ניקוי מטמון'
+      clear_cache_modal:
+        chunks: 'נבנו מחדש החלקים המפוצלים עבור {frontend} ({count} השתנו)'
+        cleared: '{name} נוקה'
+        cleared_files: '{name} נוקה ({count} קבצים)'
+        empty: 'ל-{bundle} אין דבר לקמפל'
+        failed: 'לא ניתן היה לבנות מחדש את {step}: {message}'
+        rebuilt: '{bundle} נבנה מחדש'
+        reload_button: 'טען מחדש'
+        rewritten: '{bundle} נכתב מחדש'
+        title: 'ניקוי המטמון'
+        took: '{time} אלפיות שנייה'
+        unchanged: '{bundle} כבר היה מעודכן'
+        working: 'בונה מחדש את הנכסים המקומפלים. פעולה זו עלולה להימשך זמן מה בפורומים גדולים.'
       description: 'הפורום במבט מהיר.'
+      info_button: 'מידע מערכת'
+      info_modal:
+        copy_button: 'העתק ללוח'
+        copy_error: 'ההעתקה ללוח נכשלה'
+        copy_success: 'מידע המערכת הועתק ללוח'
+        title: 'מידע מערכת'
       io_error_message: 'אין אפשרות לכתוב קבצי מערכת. יש צורך בבדיקת הרשאות ולנסות שוב. או לנסות להריץ דרך שורת פקודה.'
+      queue_paused_all_warning: 'כל עיבוד התורים מושהה. משימות יצטברו עד לחידוש העיבוד.'
+      queue_paused_manage: ניהול
+      queue_paused_warning: 'עיבוד התור מושהה (תור: {queues}). משימות יצטברו עד לחידוש העיבוד.'
       status:
         headers:
+          image-driver: 'מנהל תמונות'
           queue-driver: 'דרייבד תורים'
           scheduler-status: 'מתאם זמנים'
           session-driver: 'סשן דרייבר'
@@ -235,7 +298,14 @@ core:
           inactive: 'לא פעיל'
           never-run: 'מעולם לא רץ'
       title: 'לוח מחוונים'
+      toggle_advanced_page_button: 'הצג/הסתר דף מתקדם'
       tools_button: כלים
+    database-driver-mismatch-warning:
+      detail: "קובץ ה-<code>config.php</code> שלך מוגדר להשתמש במנהל מסד הנתונים <code>{configured}</code>, אך Flarum זיהה ששרת מסד הנתונים הוא למעשה <code>{actual}</code>.\n\nשימוש במנהל שגוי עלול לגרום לבאגים עדינים וקשים לאבחון. הגדר <code>'driver' => ''{actual}''</code> במקטע <code>database</code> של קובץ ה-<code>config.php</code> שלך. ראה <link>תיעוד Flarum</link> למידע נוסף.\n"
+      label: 'אי-התאמה במנהל מסד הנתונים'
+    database-version-warning:
+      below-recommended-detail: "שרת ה-{server} שלך מריץ גרסה <code>{version}</code>. גרסה זו נתמכת, אך Flarum ממליץ על {server} <code>{recommended}</code> ומעלה לביצועים מיטביים וכדי להישאר על מהדורה מתוחזקת. ראה <link>תיעוד Flarum</link> למידע נוסף.\n"
+      below-recommended-label: 'גרסת מסד הנתונים מיושנת'
     debug-warning:
       detail: "כשמצב <code>debug</code> מופעל, Flarum יבנה מחדש את <code>JavaScript</code> ואת ה<code>CSS</code> לכל בקשה, וזה ככל הנראה יגרום לזליגת מידע אחר כגון, סודות של מסד הנתונים, משתני מערכת ועוד.\nמומלץ בחום לבטל את מצב ה<code>debug</code> בקובץ <code>config.php</code> כשהפורום ציבורי. ראו <link>Flarum docs</link> למידע נוסף.\n"
       label: 'מצב debug מופעל'
@@ -252,6 +322,9 @@ core:
       delete_button: 'מחק קבוצה'
       delete_confirmation: 'אתה בטוח שברצונך למחוק את הקבוצה? המשתמשים שבקבוצה לא יימחקו.'
       hide_label: 'הסתרה בפורום'
+      icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
+      icon_image_label: '=> core.ref.icon_image'
+      icon_image_text: '=> core.ref.icon_image_text'
       icon_label: אייקון
       icon_text: '=> core.ref.icon_text'
       name_label: שם
@@ -265,32 +338,87 @@ core:
       title: 'ערוך חלק עליון'
     email:
       addresses_heading: כתובות
+      bounce_handling_heading: 'טיפול בהודעות חוזרות (Bounce)'
+      bounce_handling_text: 'כאשר ספק הדואר שלך מדווח שכתובת חזרה לצמיתות או סומנה כספאם, Flarum יכול לסמן את המשתמש המושפע ובאופן אופציונלי להפסיק לשלוח לו אימיילים, ובכך להגן על מוניטין השולח שלך.'
       description: 'הגדרת driver, הגדרות וכתובות בפורומים שיישלחו מיילים.'
       driver_heading: 'בחירת Driver'
       driver_label: Driver
+      format:
+        html_option: HTML
+        multipart_option: 'משולב Multipart (מומלץ)'
+        plain_option: 'טקסט רגיל'
+      format_heading: 'פורמט אימייל יוצא'
+      format_help: 'בחר את הפורמט שבו יישלחו הודעות אימייל יוצאות. האפשרות המומלצת היא <code>multipart</code>, שכן היא תאפשר לתוכנת האימייל של המשתמש להציג את הפורמט המתאים ביותר.'
       from_label: שולח
       mail_encryption_label: הצפנה
+      mail_encryption_none_help: 'ללא הצפנה. לא מומלץ לשימוש בסביבת ייצור.'
+      mail_encryption_ssl_help: 'החיבור מוצפן מההתחלה (TLS מרומז). נפוץ בשימוש עם יציאה 465.'
+      mail_encryption_tls_help: 'החיבור מתחיל לא מוצפן ומשתדרג ל-TLS (STARTTLS). נפוץ בשימוש עם יציאה 587 או 25.'
       mail_host_label: מארח
       mail_mailgun_domain_label: דומיין
       mail_mailgun_region_label: איזור
       mail_mailgun_secret_label: 'מפתח סודי'
+      mail_mailgun_webhook_signing_key_help: 'מפתח חתימת ה-HTTP webhook של Mailgun, המשמש לאימות webhooks נכנסים של החזרות/תלונות. נמצא בלוח הבקרה של Mailgun תחת Settings → Webhooks. נדרש לטיפול בהודעות חוזרות.'
+      mail_mailgun_webhook_signing_key_label: 'מפתח חתימת Webhook'
       mail_password_label: '=> core.ref.password'
       mail_port_label: פורט
+      mail_postmark_message_stream_label: 'זרם הודעות (Message stream)'
+      mail_postmark_token_label: 'אסימון שרת'
+      mail_smtp_verify_peer_help: 'אמת את תעודת ה-SSL של השרת בעת שימוש בהצפנת TLS או SSL. השבת רק אם שרת הדואר שלך משתמש בתעודה בחתימה עצמית.'
+      mail_smtp_verify_peer_label: 'אמת תעודת SSL'
       mail_username_label: '=> core.ref.username'
+      mailgun_description: 'שלח אימייל דרך ה-HTTP API של Mailgun. הזן את הדומיין והמפתח הסודי מחשבון ה-Mailgun שלך, ובחר את האזור התואם לדומיין שלך.'
       mailgun_heading: 'הגדרות Mailgun'
       not_sending_message: 'Flarum לא שולח מיילים. ייתכן שהסיבה לכך היא driver שנבחר, או משגיאות בתצורתו.'
+      postmark_description: 'שלח אימייל דרך ה-HTTP API של Postmark. ניתן לציין באופן אופציונלי זרם הודעות כדי להשתמש בזרם שאינו ברירת המחדל.'
+      postmark_heading: 'הגדרות Postmark'
+      register_webhook_button: 'רשום webhook אצל הספק'
+      register_webhook_success: 'ה-Webhook נרשם אצל ספק הדואר שלך.'
+      sections:
+        sending:
+          description: 'ממי נשלחים האימיילים של הפורום שלך, וכיצד הם נשלחים.'
+          label: שליחה
       send_test_mail_button: שליחה
       send_test_mail_heading: 'שליחת מייל בדיקה'
       send_test_mail_success: 'מייל בדיקה נשלח בהצלחה!'
       send_test_mail_text: 'זה ישלח מייל בשימוש ההגדרות למעלה, {email}.'
+      smtp_description: 'הגדר את הגדרות החיבור ל-SMTP. הגדרות נפוצות: יציאה 587 עם TLS, או יציאה 465 עם SSL.'
       smtp_heading: 'הגדרות SMTP'
+      suppress_bounced_help: 'כאשר מופעל, משתמשים שכתובתם חזרה או שהגישו תלונת ספאם ידולגו בעת שליחת אימיילים של התראות, עד שיעדכנו ויאמתו את כתובתם.'
+      suppress_bounced_label: 'הפסק לשלוח אימיילים לכתובות חוזרות'
       title: '=> core.ref.email'
+      unregister_webhook_button: 'הסר webhook מהספק'
+      unregister_webhook_success: 'ה-Webhook הוסר מספק הדואר שלך.'
+      webhook_password_label: 'סיסמת Webhook'
+      webhook_url_help: 'הוסף כתובת URL זו כ-webhook בלוח הבקרה של ספק הדואר שלך, עם אירועי החזרה ותלונת ספאם מופעלים.'
+      webhook_url_label: 'כתובת URL של Webhook'
+      webhook_url_provision_help: 'לחיצה על "רשום webhook אצל הספק" מוסיפה כתובת URL זו לספק הדואר שלך באופן אוטומטי.'
+      webhook_username_help: 'בחר שם משתמש ללא נקודתיים וסיסמה חזקה. אלה נדרשים על ידי מנהלים המאמתים webhooks עם שם משתמש וסיסמה, ועבור פורומים מאחורי אימות HTTP בסיסי. פרטי הגישה כלולים בכתובת ה-URL של ה-webhook. לאחר שינויים, רשום שוב את ה-webhook או עדכן את כתובת ה-URL שלו בלוח הבקרה של הספק.'
+      webhook_username_label: 'שם משתמש של Webhook'
+    email_bounces:
+      about: 'אירועי החזרה ותלונות ספאם שדווחו על ידי ספק הדואר שלך, נספרים בכל תקופה. כולל אירועים עבור משתמשים שתיקנו מאז את כתובתם.'
+      affected: '{count, plural, =0 {אין כתובות מושפעות כעת} one {כתובת # מושפעת כעת} other {# כתובות מושפעות כעת}}'
+      load_error: 'לא ניתן היה לטעון את סטטיסטיקות ההחזרות. אנא נסה שוב מאוחר יותר.'
+      not_configured: 'הטיפול בהודעות חוזרות אינו מוגדר במלואו, ולכן לא יתקבלו החזרות. <a>בדוק את הגדרות האימייל שלך.</a>'
+      period_hour: 'בשעה האחרונה'
+      period_month: 'בחודש האחרון'
+      period_total: 'כל הזמן'
+      period_week: 'בשבוע האחרון'
+      recovered: '{count, plural, =0 {אף אחת לא התאוששה} one {# התאוששה} other {# התאוששו}}'
+      refresh: רענן
+      title: 'החזרות אימייל (Bounces)'
+      view_affected: 'צפה במשתמשים מושפעים'
     extension:
+      abandoned_no_replacement: 'הרחבה זו אינה מתוחזקת עוד על ידי יוצרה וייתכן שלא תקבל עדכונים.'
+      abandoned_with_replacement: 'הרחבה זו הוחלפה על ידי {replacement}. שקול לעבור לחבילה החלופית.'
       configure_scopes: 'קביעת תצורה של טווחים'
       confirm_purge: 'טיהור יסיר את כל ערכי מסד הנתונים והנכסים הקשורים להרחבה. זה לא יסיר את ההתקנה של התוסף; זה חייב להיעשות דרך Composer. האם ברצונך להמשיך?'
+      database_driver_mismatch: 'הרחבה זו אינה תומכת במנהל מסד הנתונים המוגדר שלך.'
+      deprecated: מיושן
       disabled: מבוטל
       enable_to_see: 'הפעלת ההרחבה לצפיה בשינויי ההגדרות.'
       enabled: מופעל
+      general_tab: כללי
       info_links:
         discuss: דיון
         documentation: תיעוד
@@ -300,6 +428,7 @@ core:
         website: אתר
       no_permissions: 'אין הרשאות להרחבה זו.'
       no_settings: 'אין הגדרות להרחבה זו.'
+      no_settings_or_permissions: 'להרחבה זו אין הגדרות או הרשאות.'
       open_modal: 'פתיחת הגדרות'
       permissions_title: הרשאות
       purge_button: טיהור
@@ -307,22 +436,66 @@ core:
         button_label: 'קרא אותי'
         no_readme: 'הרחבה זו אינה כוללת קובץ README'
         title: 'מסמכי ההרחבה {extName}'
+      replaced: הוחלפה
+      reset_settings:
+        button: 'אפס הגדרות'
+        cancel_button: ביטול
+        confirm_button: איפוס
+        title: 'אפס הגדרות'
+        title_extension: 'אפס הגדרות {extensionTitle}'
+        warning: 'פעולה זו אינה הפיכה. ההגדרות להלן יימחקו לצמיתות ממסד הנתונים ויחזרו לברירת המחדל שלהן. נתוני הרחבה זו לא יושפעו.'
+      safe_mode_warning: 'מצב בטוח מופעל כעת. הרחבות אינן נטענות ולכן הגדרותיהן אינן נגישות.'
+      unsaved_changes: 'שינויים שלא נשמרו'
+    extensions-health-widget:
+      abandoned_no_replacement: 'אין חלופה זמינה'
+      abandoned_with_replacement: 'הוחלפה על ידי {replacement}'
+      all_healthy: 'כל ההרחבות תקינות.'
+      section_abandoned_empty: 'לא נמצאו בעיות.'
+      section_abandoned_heading: 'דורש תשומת לב'
+      section_abandoned_help: 'הרחבות אלו אינן מתוחזקות עוד או שעלולות להיות להן בעיות תאימות. שקול לעדכן, להחליף או להסיר אותן.'
+      section_disabled_empty: 'כל ההרחבות מופעלות.'
+      section_disabled_heading: מושבתות
+      section_disabled_help: 'הרחבות אלו מותקנות אך אינן מופעלות כעת. הפעל אותן מדף ההגדרות שלהן, או הסר אותן אם אינן נחוצות עוד.'
+      section_suggested_empty: 'אין הצעות.'
+      section_suggested_heading: מומלצות
+      section_suggested_help: 'הרחבות Flarum יכולות להוסיף תכונות נוספות אופציונליות על ידי ציון הרחבות או חבילות אחרות. אלו עשויות להוסיף תכונות או אינטגרציות נוספות.'
+      suggested_by: 'מומלצת על ידי {extension}'
+      title: 'תקינות הרחבות'
+    failed_jobs:
+      delete: מחק
+      details: פרטים
+      meta: 'תור {queue} · נכשל {time}'
+      none: 'אין משימות שנכשלו.'
+      retry: 'נסה שוב'
+      retry_all: 'נסה שוב הכול'
+      title: 'משימות שנכשלו'
     header:
       get_help: 'השגת עזרה'
       log_out_button: '=> core.ref.log_out'
+      search_placeholder: חיפוש...
+      search_role_label: חיפוש
     loading:
       title: 'אנא המתן...'
+    models:
+      discussions: '=> core.ref.discussions'
+      posts: '=> core.ref.posts'
+      users: '=> core.ref.users'
     nav:
+      advanced_button: '=> core.admin.advanced.title'
+      advanced_title: '=> core.admin.advanced.description'
       appearance_button: '=> core.admin.appearance.title'
       appearance_title: '=> core.admin.appearance.description'
       basics_button: '=> core.admin.basics.title'
       basics_title: '=> core.admin.basics.description'
       categories:
+        analytics: אנליטיקה
         authentication: התחברות
         core: 'הגדרות ראשיות'
         discussion: דיון
         feature: תכונות
         formatting: פורמט
+        forum-widget: 'ווידג''טים של הפורום'
+        infrastructure: תשתית
         language: שפות
         moderation: ניהול
         other: 'הרחבות נוספות'
@@ -347,6 +520,7 @@ core:
       delete_posts_forever_label: 'הסרת הודעות לצמיטוט'
       delete_posts_label: 'הסרת הודעות'
       description: 'הגדרת הרשאות שונות בפורום.'
+      edit_own_avatar_label: 'עריכת אווטאר עצמי'
       edit_posts_label: 'עריכת הודעות'
       edit_users_credentials_label: 'עריכת אישורי משתמש'
       edit_users_groups_label: 'עריכת קבוצות משתמשים'
@@ -358,6 +532,9 @@ core:
       participate_heading: השתתפות
       post_without_throttle_label: 'מספר תגובות ברצף ללא המתנה'
       read_heading: קריאה
+      remove_scope_button: '=> core.ref.remove'
+      remove_scope_confirmation: 'האם אתה בטוח שברצונך להסיר את ההיקף {scope}?'
+      remove_scope_label: 'הסר היקף של {scope}'
       rename_discussions_label: 'שינוי כותרת דיון'
       reply_to_discussions_label: 'פרסום תגובה בדיון'
       search_users_label: '=> core.ref.search_users'
@@ -378,15 +555,32 @@ core:
       members_button: '=> core.group.members'
       signup_closed_button: סגור
       signup_open_button: פתוח
+    queue_widget:
+      failed: נכשל
+      pending: ממתין
+      refresh: רענן
+      reserved: בביצוע
+      title: תור
+    search_source:
+      general:
+        heading: כללי
     settings:
       saved_message: 'השינויים שלך נשמרו.'
+      select_dropdown_custom_label: 'מותאם אישית'
       submit_button: '=> core.ref.save_changes'
+    streaming-warning:
+      check_again_button: 'בדוק שוב'
+      detail: 'שרת זה מעכב תגובות שאמורות להגיע לדפדפן תוך כדי כתיבתן, ושולח אותן רק לאחר שהן מושלמות. התקדמות, כגון ניקוי המטמון, ותגובות שנכתבות עם הגעתן, מוצגות רק בסוף. כבה אגירה (buffering) עבור אתר זה בכל מקום שבו היא מופעלת: output_buffering או zlib.output_compression של PHP, mod_deflate של Apache (או flushpackets=on עבור PHP-FPM מאחורי mod_proxy_fcgi), fastcgi_buffering או proxy_buffering של nginx, או פרוקסי או CDN לפני האתר.'
+      label: 'תגובות מעוכבות'
     upload_image:
       remove_button: '=> core.ref.remove'
+      set_by_extension_text: 'נקבע על ידי {extension}, ולכן לא ניתן לשנות זאת כאן.'
+      set_in_code_text: 'נקבע בקוד הפורום, ולכן לא ניתן לשנות זאת כאן.'
       upload_button: 'בחר תמונה...'
     users:
       create_user_button: 'משתמש חדש'
       description: 'רשימת כל המשתמשים בפורום.'
+      filters_label: 'סנן לפי:'
       grid:
         columns:
           display_name:
@@ -395,11 +589,19 @@ core:
             title: '=> core.ref.email'
             visibility_hide: 'הסתרת כתובת מייל'
             visibility_show: 'הצגת כתובת מייל'
+          email_bounced:
+            bounced: 'המסירה נכשלה'
+            title: 'מסירת אימייל'
           group_badges:
             no_badges: ללא
             title: קבוצות
           join_time:
             title: הצטרפות
+          user_actions:
+            edit_user:
+              button: '=> core.ref.edit'
+              tooltip: 'ערוך את {username}'
+            title: פעולות
           user_id:
             title: ID
           username:
@@ -410,19 +612,50 @@ core:
       title: '=> core.ref.users'
       total_users: 'סך הכל משתמשים: {count}'
   api:
+    app_icon_too_small_message: 'סמל האפליקציה חייב להיות ברוחב או בגובה של לפחות {size} פיקסלים, כדי שיישאר חד במסכי הבית.'
+    image_set_by_code_message: 'תמונה זו נקבעה בקוד הפורום, ולכן לא ניתן לשנותה כאן.'
+    image_set_by_theme_message: 'תמונה זו נקבעה על ידי ההרחבה {extension}, ולכן לא ניתן לשנותה כאן.'
     invalid_filter_type:
       must_be_numeric_message: 'הסנן {filter} חייב להיות מספרי.'
       must_not_be_array_message: 'הסנן {filter} צריך להיות לא מערכי(array).'
       must_not_be_multidimensional_array_message: 'הסנן {filter} חייב להיות לא תלת-מערכי (multidimensional array).'
+    invalid_username_message: 'שם המשתמש יכול להכיל רק אותיות, ספרות ומקפים. עם אות אחת לפחות.'
   email:
+    abandoned_extensions:
+      body_intro: 'ההרחבות המותקנות הבאות סומנו כנטושות:'
+      body_outro: 'אנא בדוק הרחבות אלו ושקול לעבור לחלופות היכן שזמין.'
+      line_no_replacement: '{package} (אין חלופה זמינה)'
+      line_with_replacement: '{package} (חלופה מוצעת: {replacement})'
+      subject: 'נדרשת פעולה: זוהו הרחבות נטושות'
     activate_account:
+      body: "מישהו (בתקווה שזה אתה!) נרשם אל {forum} עם כתובת אימייל זו.\n\nאם זה היית אתה, פשוט לחץ על הקישור הבא וחשבונך יופעל:\n{url}\n\nאם לא נרשמת, אנא התעלם מאימייל זה.\n"
       subject: 'הפעל את החשבון החדש שלך'
     confirm_email:
+      body: "מישהו (בתקווה שזה אתה!) שינה את כתובת האימייל שלו ב-{forum} לכתובת זו.\n\nאם זה היית אתה, פשוט לחץ על הקישור הבא והאימייל שלך יאושר:\n{url}\n\nאם זה לא היית אתה, אנא התעלם מאימייל זה.\n"
       subject: 'אשר את כתובת המייל החדשה שלך'
+    greeting: 'היי {displayName},'
+    informational:
+      default_title: מידע
+      footer: 'אימייל זה נשלח אל {userEmail} כשירות מידע הקשור לחשבונך ב-[{forumTitle}]({forumUrl}).'
+      footer_plain: 'אימייל זה נשלח אל {userEmail} כשירות מידע הקשור לחשבונך ב-{forumTitle}.'
+    notification:
+      default_title: התראה
+      footer:
+        main_text: 'אימייל זה נשלח אל {email} מכיוון שהתראות אימייל עבור "{type}" מופעלות עבור חשבונך ב-[{forumTitle}]({forumUrl}).'
+        main_text_generic: 'אימייל זה נשלח אל {email} מכיוון שהתראות אימייל מופעלות עבור חשבונך ב-[{forumTitle}]({forumUrl}).'
+        main_text_generic_plain: 'אימייל זה נשלח אל {email} מכיוון שהתראות אימייל מופעלות עבור חשבונך ב-{forumTitle}.'
+        main_text_plain: 'אימייל זה נשלח אל {email} מכיוון שהתראות אימייל עבור "{type}" מופעלות עבור חשבונך ב-{forumTitle}.'
+        settings_text: 'נהל את הגדרות ההתראות שלך [כאן]({settingsLink}).'
+        settings_text_plain: 'נהל את הגדרות ההתראות שלך כאן: {settingsLink}'
+        unsubscribe_text: 'אם ברצונך להפסיק לקבל סוג זה של התראות, [בטל הרשמה כאן]({unsubscribeLink}).'
+        unsubscribe_text_plain: 'אם ברצונך להפסיק לקבל סוג זה של התראות, בטל הרשמה כאן: {unsubscribeLink}'
     reset_password:
+      body: "מישהו (בתקווה שזה אתה!) שלח בקשת שכחתי סיסמה עבור חשבונך ב-{forum}.\n\nאם זה היית אתה, לחץ על הקישור הבא כדי לאפס את סיסמתך:\n{url}\n\nאם אינך רוצה לשנות את סיסמתך, פשוט התעלם מאימייל זה ודבר לא יקרה.\n"
       subject: '=> core.ref.reset_your_password'
     send_test:
+      body: "זהו אימייל בדיקה כדי לאשר שהגדרות האימייל שלך ב-Flarum פועלות כראוי.\n\nאם זה היית אתה, אימייל זה אומר שההגדרות שלך עובדות!\n\nאם זה לא היית אתה, אנא התעלם מאימייל זה.\n"
       subject: 'בדיקת מייל Flarum'
+    signoff: 'צוות {forumTitle}'
   forum:
     change_email:
       confirm_password_placeholder: '=> core.ref.confirm_password'
@@ -437,10 +670,13 @@ core:
       title: '=> core.ref.change_password'
     composer:
       close_tooltip: סגור
+      discard_button: 'מחק טיוטה'
       exit_full_screen_tooltip: 'צא ממסך מלא'
       full_screen_tooltip: 'מסך מלא'
+      keep_writing_button: 'המשך לכתוב'
       minimize_tooltip: מזער
       preview_tooltip: 'צפיה מקדימה'
+      restore_tooltip: שחזר
     composer_discussion:
       body_placeholder: 'כתוב פוסט...'
       discard_confirmation: 'לא פרסמת את הדיון שלך. בטוח שברצונך לוותר עליו?'
@@ -474,6 +710,7 @@ core:
       empty_text: 'נראה שאין פה דיונים.'
       load_more_button: '=> core.ref.load_more'
       replied_text: '{username} הגיב {ago}'
+      skip_discussion_list_pane: 'דלג על חלונית רשימת הדיונים'
       started_text: '{username} יצר {ago}'
       total_replies_a11y_label: '{count, plural, one {תגובה #} other {# תגובות}}'
       unread_replies_a11y_label: '{count, plural, one {הודעה שלא נקראה #} other {# הודעות שלא נקראו}}. סימון {count, plural, one {reply} other {replies}} כנקרא.'
@@ -497,25 +734,42 @@ core:
       session_dropdown_accessible_label: 'פתיחת תפריט אפשרויות'
       settings_button: '=> core.ref.settings'
       sign_up_link: '=> core.ref.sign_up'
+      theme_switcher_accessible_label: 'שנה ערכת נושא'
     index:
       all_discussions_link: '=> core.ref.all_discussions'
       cannot_start_discussion_button: 'לא ניתן ליצור דיון'
+      mark_all_as_read_button: '=> core.ref.mark_all_as_read'
       mark_all_as_read_confirmation: 'בטוח שברצונך לסמן את כל הדיונים כנקראו?'
       mark_all_as_read_tooltip: '=> core.ref.mark_all_as_read'
+      mark_filtered_as_read_button: 'סמן כנקרא'
+      mark_filtered_as_read_confirmation: 'האם אתה בטוח שברצונך לסמן את הדיונים התואמים למסננים הנוכחיים כנקראו?'
       meta_title_text: '=> core.ref.all_discussions'
+      refresh_tooltip: '=> core.ref.refresh'
+      skip_to_main_content: 'דלג לתוכן הראשי'
       start_discussion_button: '=> core.ref.start_a_discussion'
       toggle_sidenav_dropdown_accessible_label: 'פתיחת תפריט ניווט'
     index_sort:
+      az_button: '=> core.ref.title_az'
       latest_button: אחרונים
+      newest_button: '=> core.ref.newest'
+      oldest_button: '=> core.ref.oldest'
+      relevance_button: '=> core.ref.relevance'
       toggle_dropdown_accessible_label: 'שינוי מיון הדיונים'
       top_button: מובילים
+      za_button: '=> core.ref.title_za'
     log_in:
       forgot_password_link: 'שכחת סיסמא?'
+      invalid_login_message: '=> core.ref.invalid_login_message'
       password_placeholder: '=> core.ref.password'
+      remember_me_label: '=> core.ref.remember_me_label'
       sign_up_text: 'אין לכם חשבון? <a>הירשמו</a>'
       submit_button: '=> core.ref.log_in'
       title: '=> core.ref.log_in'
+      too_many_attempts_message: '=> core.ref.too_many_login_attempts_message'
+      username_or_email_placeholder: '=> core.ref.username_or_email_placeholder'
     notifications:
+      delete_all_button: 'מחק הכול'
+      delete_all_confirm: 'האם אתה בטוח שברצונך למחוק את כל ההתראות? פעולה זו אינה הפיכה'
       delete_all_tooltip: 'הסרת כל ההתראות'
       discussion_renamed_text: '{username} שינה את הכותרת'
       empty_text: 'אין התראות'
@@ -528,6 +782,10 @@ core:
       edited_text: נערך
       edited_tooltip: '{username} ערך {ago}'
       number_tooltip: 'הודעה #{number}'
+      source_api_label: API
+      source_api_tooltip: 'פורסם דרך ה-API'
+      source_app_tooltip: 'פורסם דרך אפליקציה מחוברת'
+      source_text: 'באמצעות {source}'
     post_controls:
       delete_button: '=> core.ref.delete'
       delete_confirmation: 'להסיר את ההודעה הזו לתמיד? פעולה זו לא ניתנת לשחזור.'
@@ -536,6 +794,10 @@ core:
       hide_confirmation: 'האם ברצונך להסיר את ההודעה הזו?'
       restore_button: '=> core.ref.restore'
       toggle_dropdown_accessible_label: 'פתיחת אפשרויות פעולות הודעה'
+    post_list:
+      empty_text: 'נראה שאין כאן תגובות.'
+      in_discussion_text: 'ב-{discussion}'
+      load_more_button: '=> core.ref.load_more'
     post_scrubber:
       now_link: עכשיו
       original_post_link: 'הודעה מקורית'
@@ -547,6 +809,13 @@ core:
       load_more_button: '=> core.ref.load_more'
       reply_placeholder: '=> core.ref.write_a_reply'
       time_lapsed_text: 'אחרי {period}'
+    posts:
+      meta_title_text: 'תוצאות חיפוש תגובות'
+      refresh_tooltip: '=> core.ref.refresh'
+    posts_sort:
+      newest_button: '=> core.ref.newest'
+      oldest_button: '=> core.ref.oldest'
+      relevance_button: '=> core.ref.relevance'
     rename_discussion:
       submit_button: '=> core.ref.rename'
       title: 'שנה כותרת'
@@ -586,6 +855,16 @@ core:
       account_heading: חשבון
       change_email_button: '=> core.ref.change_email'
       change_password_button: '=> core.ref.change_password'
+      color_scheme_heading: 'ערכת צבעים'
+      color_schemes:
+        auto_mode_label: 'העדפת מערכת'
+        dark_hc_mode_label: '=> core.ref.dark_hc_mode_label'
+        dark_mode_label: '=> core.ref.dark_mode_label'
+        light_hc_mode_label: '=> core.ref.light_hc_mode_label'
+        light_mode_label: '=> core.ref.light_mode_label'
+      device_heading: מכשיר
+      haptic_feedback_help: 'זמין רק במכשירים ניידים נתמכים'
+      haptic_feedback_label: 'הפעל משוב רטט (Haptic)'
       notification_checkbox_a11y_label_template: 'קבלת התראת "{description}" דרך {method}'
       notifications_heading: '=> core.ref.notifications'
       notify_by_email_heading: '=> core.ref.email'
@@ -593,6 +872,7 @@ core:
       notify_discussion_renamed_label: 'מישהו שינה כותרת של דיון שיצרתי'
       privacy_disclose_online_label: 'אפשר למשתמשים לראות מתי אני מחובר/ת'
       privacy_heading: פרטיות
+      reset_notifications_button: 'אפס לברירת מחדל'
       title: '=> core.ref.settings'
     sign_up:
       dismiss_button: '=> core.ref.okay'
@@ -624,6 +904,9 @@ core:
       delete_success_message: 'המשתמש <i>{username} ({email})</i> הוסר'
       edit_button: '=> core.ref.edit'
       toggle_dropdown_accessible_label: 'פתיחת תפריט פעולות משתמש'
+    user_email_bounced:
+      alert_message: 'האימייל אל {email} חזר או דווח כספאם. אנא בדוק את כתובת האימייל שלך או פנה למנהל.'
+      update_button: 'עדכן אימייל'
     user_email_confirmation:
       alert_message: '=> core.ref.confirmation_email_sent'
       resend_button: 'שלח מחדש את מייל האישור'
@@ -642,15 +925,29 @@ core:
   lib:
     alert:
       dismiss_a11y_label: 'הסתרת התראה'
+    assets_updated:
+      message: 'גרסה חדשה יותר של דף זה זמינה.'
+      reload_button: 'טען מחדש'
     badge:
       hidden_tooltip: מוסתר
+    confirm_modal:
+      cancel_button: ביטול
+      confirm_button: אישור
+    connection_restored_message: 'החיבור שלך שוחזר.'
     data_segment:
       label: '{label}:'
+    datetime_formats:
+      fullTime: LLLL
+      humanTimeLong: ll
+      humanTimeShort: 'D MMM'
+      scrubber: 'MMMM YYYY'
+      userListJoinDate: LLL
     debug_button: Debug
     dropdown:
       toggle_dropdown_accessible_label: 'פתיחת תפריט'
     edit_user:
       activate_button: 'משתמש פעיל'
+      clear_email_bounce_label: 'נקה סימון החזרת אימייל או תלונת ספאם'
       email_heading: '=> core.ref.email'
       email_label: '=> core.ref.email'
       groups_heading: קבוצות
@@ -664,16 +961,91 @@ core:
       username_label: '=> core.ref.username'
     error:
       circular_dependencies_message: 'תלויות חוזרות התגלו: {extensions}. מבטל. אנא בטלו את אחד התוספים ונסו שנית.'
+      db_error_message: 'שאילתת מסד הנתונים נכשלה. ייתכן שהדבר נגרם מאי-תאימות בין הרחבה למנהל מסד הנתונים שלך.'
       dependent_extensions_message: 'אין אפשרות לבטל את ההרחבה {extension} עד שלא יבוטלו ההרחבות הבאות: {extensions}'
       extension_initialiation_failed_message: 'התוסף {extension} נכשל באתחול, אנא בדקו את קונסול הדפדפן למידע נוסף.'
+      extension_runtime_failed_message: '{extension} נתקלה בשגיאה בזמן הריצה. בדוק את מסוף הדפדפן למידע נוסף.'
       generic_cross_origin_message: 'אופס! משהו השתבש בזמן בקשת cross-origin. טענו את העמוד מחדש ונסו שנית.'
       generic_message: 'אופס! משהו השתמש. רענן את הדף ונסה שוב.'
       missing_dependencies_message: 'אין אפשרות להפעיל את ההרחבה {extension} עד שלא יופעלו ההרחבות הבאות: {extensions}'
+      network_message: 'נראה שמשהו השתבש בחיבור שלך. אנא בדוק את הרשת ונסה שוב.'
       not_found_message: 'המקור המבוקש לא נמצא.'
+      offline_message: 'נראה שאתה לא מחובר לאינטרנט. אנא בדוק את החיבור שלך ונסה שוב.'
       payload_too_large_message: 'הבקשה גדולה מדי לטעינה.'
       permission_denied_message: 'אין לך גישה לעשות את זה.'
       rate_limit_exceeded_message: 'פעולותיך מהירות מדי. נסה שוב עוד כמה שניות.'
       render_failed_message: 'מצטערים, נתקלנו בשגיאה בהצגת תוכן. אם אתה משתמש, נסה שוב מאוחר יותר. אם אתה מנהל מערכת, עיין בקבצי יומן הרישום של Flarum לקבלת מידע נוסף.'
+    gambits:
+      discussions:
+        author:
+          hint: 'שם משתמש או רשימת שמות משתמשים מופרדת בפסיקים'
+          key: מחבר
+        created:
+          hint: '2020-12-31 או 2020-12-31..2021-09-30'
+          key: נוצר
+        hidden:
+          key: מוסתר
+        unread:
+          key: לא-נקרא
+      group_keys:
+        allows: מאפשר
+        has: יש
+        is: הוא
+      posts:
+        discussion:
+          hint: 'מזהה הדיון'
+          key: דיון
+        source:
+          hint: 'api, או רשימת מקורות מופרדת בפסיקים'
+          key: מקור
+      users:
+        bounced:
+          key: חזר
+        email:
+          hint: example@machine.local
+          key: אימייל
+        group:
+          hint: 'שמות קבוצות ביחיד או ברבים'
+          key: קבוצה
+    group_selector:
+      placeholder: 'בחר קבוצה'
+    icon_image_input:
+      remove_button: הסר
+      replace_button: 'החלף תמונה'
+      upload_button: 'העלה תמונה'
+    icon_picker:
+      count_text: '{count, plural, one {סמל #} other {# סמלים}}'
+      families:
+        brands: מותגים
+        classic: קלאסי
+        duotone: Duotone
+        sharp: 'חד (Sharp)'
+        sharp_duotone: 'Sharp Duotone'
+      family_label: 'משפחת סמלים'
+      forced_style_text: 'כל סמל בפורום זה מוצג בסגנון שהוגדר בדף המתקדם, כך שהסגנון שתבחר כאן לא יוצג כל עוד הגדרה זו פעילה.'
+      label: 'בחר סמל'
+      more_text: 'מציג {shown} מתוך {count}. חפש כדי לצמצם.'
+      no_results_text: 'אין סמלים תואמים.'
+      open_button: 'בחר סמל'
+      remove_button: 'הסר סמל'
+      search_placeholder: 'חפש סמלים, או הקלד מחלקה'
+      unreadable_text: 'לא ניתן להציג כאן רשימת סמלים, מכיוון שסגנונות הפורום מוגשים מאתר אחר שאינו מאפשר זאת. הקלד במקום זאת מחלקה של סמל, כגון {example}.'
+      use_button: 'השתמש ב-{value}'
+      weights:
+        light: 'דק (Light)'
+        regular: 'רגיל (Regular)'
+        solid: 'מלא (Solid)'
+        thin: 'דקיק (Thin)'
+    index_sort:
+      az_button: '=> core.ref.title_az'
+      latest_button: '=> core.ref.latest'
+      newest_button: '=> core.ref.newest'
+      oldest_button: '=> core.ref.oldest'
+      relevance_button: '=> core.ref.relevance'
+      top_button: '=> core.ref.top'
+      za_button: '=> core.ref.title_za'
+    input:
+      clear_button: 'נקה קלט'
     loading_indicator:
       accessible_label: '=> core.ref.loading'
     meta_titles:
@@ -681,15 +1053,58 @@ core:
       without_page_title: '{pageNumber, plural, =1 {{forumName}} other {עמוד # - {forumName}}}'
     modal:
       close: סגירה
+    multi_select:
+      placeholder: 'בחר אפשרויות מרובות'
     nav:
       drawer_button: 'פתיחת עורך תפריט ניווט'
+      pin_pane_button: 'הצמד רשימת דיונים'
+    notices:
+      bisecting: 'מריץ תהליך בידוד הרחבות כדי לזהות איזו הרחבה גורמת לתקלה.'
+      bisecting_continue: 'המשך בידוד'
+      maintenance_mode_low: 'בתחזוקה. רק מנהלים יכולים לגשת לפורום.'
+      maintenance_mode_safe: 'בתחזוקה במצב בטוח. רק מנהלים יכולים לגשת לפורום ואף הרחבה אינה נטענת.'
     number_suffix:
       kilo_text: K
       mega_text: M
+    overflowing_list:
+      toggle_accessible_label: 'פריטים נוספים'
+    pagination:
+      back_button: 'הדף הקודם'
+      first_button: 'עבור לדף הראשון'
+      go_to_page_textbox_a11y_label: 'עבור ישירות למספר דף'
+      last_button: 'עבור לדף האחרון'
+      next_button: 'הדף הבא'
+      page_counter: 'דף {current} מתוך {total}'
+    search:
+      gambit_minus_button_a11y_label: 'הוסף מסנן שלילי'
+      gambit_plus_button_a11y_label: 'הוסף מסנן חיובי'
+      no_results_text: 'נראה שאין כאן תוצאות.'
+      no_search_text: 'עדיין לא חיפשת דבר.'
+      options_heading: 'אפשרויות חיפוש'
+      placeholder: חיפוש...
+      preview_heading: 'תצוגה מקדימה של חיפוש'
+      search_active_button_accessible_label: 'שנה חיפוש: {query}'
+      search_clear_button_accessible_label: 'נקה שאילתת חיפוש'
+      title: חיפוש
+    search_source:
+      discussions:
+        all_button: 'חפש בכל הדיונים עבור "{query}"'
+        heading: '=> core.ref.discussions'
+      posts:
+        all_button: 'חפש בכל התגובות עבור "{query}"'
+        heading: '=> core.ref.posts'
+      users:
+        heading: '=> core.ref.users'
     series:
       glue_text: ', '
       three_text: '{first}, {second} ו-{third}'
       two_text: '{first} ו-{second}'
+    user_selection_modal:
+      empty_results: 'לא נמצאו משתמשים התואמים לחיפוש שלך.'
+      max_items_to_select: '{count, plural, one {בחר עד משתמש #} other {בחר עד # משתמשים}}'
+      search_placeholder: '=> core.ref.search_users'
+      submit_button: '=> core.ref.okay'
+      title: 'בחר משתמשים רלוונטיים'
     username:
       deleted_text: '[הוסר]'
   ref:
@@ -704,6 +1119,8 @@ core:
     custom_footer_title: 'עריכת תחתית מתואמת אישית'
     custom_header_text: 'הוספת HTML להצגה בחלק העליון ביותר של העמוד, מעל לוגו הפורום.'
     custom_header_title: 'עריכת חלק עליון מתואם אישית'
+    dark_hc_mode_label: 'מצב כהה בניגודיות גבוהה'
+    dark_mode_label: 'מצב כהה'
     delete: הסרה
     delete_forever: 'הסרה לצמיטוט'
     discussions: נושאים
@@ -713,7 +1130,14 @@ core:
     extensions: הרחבות
     generic_confirmation_message: 'האם ברצונך להמשיך? הפעולה הזו לא ניתנת לשיחזור.'
     icon: אייקון
+    icon_image: 'תמונת סמל'
+    icon_image_animated_webp_text: 'WebP מונפש דורש את מנהל התמונות Imagick.'
+    icon_image_text: 'תמונה שתוצג במקום הסמל. הסמל עדיין ישמש במקומות שבהם לא ניתן להציג תמונה. PNG, JPEG, GIF, WebP או BMP; תמונות מונפשות שומרות על הפריים הראשון שלהן.'
     icon_text: 'כתבו כל שם של אייקון <a>FontAwesome</a> , <em>כולל</em> ההקדמה <code>fas fa-</code> .'
+    invalid_login_message: 'פרטי ההתחברות שלך שגויים.'
+    latest: אחרונים
+    light_hc_mode_label: 'מצב בהיר בניגודיות גבוהה'
+    light_mode_label: 'מצב בהיר'
     load_more: 'טען עוד'
     loading: טוען...
     log_in: התחברות
@@ -721,12 +1145,17 @@ core:
     mark_all_as_read: 'סמן הכל כנקרא'
     never: 'אף פעם'
     new_token: 'Token חדש'
+    newest: 'החדשים ביותר'
     next_page: 'דף הבא'
     notifications: התראות
     okay: אישור
+    oldest: 'הישנים ביותר'
     password: סיסמא
     posts: הודעות
     previous_page: 'עמוד קודם'
+    refresh: רענן
+    relevance: רלוונטיות
+    remember_me_label: 'זכור אותי'
     remove: הסרה
     rename: 'שינוי שם'
     reply: תגובה
@@ -739,7 +1168,12 @@ core:
     sign_up: הרשמה
     some_others: '{count, plural, one {# אחר} other {# אחרים}}'
     start_a_discussion: 'יצירת דיון'
+    title_az: 'כותרת (A–Z)'
+    title_za: 'כותרת (Z–A)'
+    too_many_login_attempts_message: 'יותר מדי ניסיונות התחברות כושלים. אנא המתן מספר דקות ונסה שוב.'
+    top: מובילים
     username: 'שם משתמש'
+    username_or_email_placeholder: 'שם משתמש או אימייל'
     users: משתמשים
     view: צפיה
     write_a_reply: 'כתיבת תגובה...'
@@ -772,21 +1206,54 @@ core:
       csrf_token_mismatch: 'לא היית פעיל יותר מדי זמן.'
       csrf_token_mismatch_return_link: 'חזרה, ונסו שנית'
       invalid_confirmation_token: 'מייל אימות כבר שומש או שאינו תקין.'
+      maintenance_mode_link: 'התחברות מנהל'
+      maintenance_mode_message: 'הפורום נמצא כעת בתחזוקה. אנא חזור מאוחר יותר.'
+      maintenance_mode_title: תחזוקה
+      method_not_allowed: 'דף זה אינו תומך בשיטת בקשה זו.'
       not_authenticated: 'אין באפשרותך להגיע לעמוד הזה. נסו שנית לאחר ההתחברות.'
       not_found: 'עמוד שביקשת אינו קיים.'
+      not_found_actions_label: 'לאן להמשיך מכאן'
+      not_found_description: 'לא מצאנו את הדף הזה. ייתכן שהוא הועבר, או שעליך להתחבר כדי לצפות בו. הנה כמה דרכים לחזור.'
+      not_found_discussions_link: 'עיין בכל הדיונים'
+      not_found_home_link: 'עבור לדף הבית'
       not_found_return_link: 'חזרה ל{forum}'
+      not_found_search_button: חיפוש
+      not_found_search_label: 'חפש בפורום'
+      not_found_search_placeholder: 'חפש דיונים'
+      not_found_title: 'הדף לא נמצא'
       permission_denied: 'אין באפשרותך להגיע לעמוד הזה.'
       unknown: 'התרחשה שגיאה בטעינת העמוד.'
     index:
       all_discussions_heading: '=> core.ref.all_discussions'
       next_page_button: '=> core.ref.next_page'
       previous_page_button: '=> core.ref.previous_page'
+    layout:
+      skip_to_content: 'דלג לתוכן'
+    log_in:
+      invalid_login_message: '=> core.ref.invalid_login_message'
+      password_placeholder: '=> core.ref.password'
+      remember_me_label: '=> core.ref.remember_me_label'
+      submit_button: '=> core.ref.log_in'
+      title: '=> core.ref.log_in'
+      too_many_attempts_message: '=> core.ref.too_many_login_attempts_message'
+      username_or_email_placeholder: '=> core.ref.username_or_email_placeholder'
     log_out:
       log_out_button: '=> core.ref.log_out'
       log_out_confirmation: 'האם ברצונך להתנתק מ{forum}?'
       title: '=> core.ref.log_out'
+    offline:
+      text: 'לא ניתן להתחבר אל {forum}. בדוק את החיבור שלך: הדף ייטען מחדש ברגע שהחיבור יחזור.'
+      title: 'אין חיבור'
     reset_password:
       confirm_password_label: 'אימות סיסמה חדשה'
       new_password_label: 'סיסמה חדשה'
       submit_button: '=> core.ref.save_changes'
       title: '=> core.ref.reset_your_password'
+    unsubscribe_email:
+      confirm_button: אישור
+      confirm_message: 'ביקשת לבטל את ההרשמה להתראות אימייל מסוג "{type}" מאת {forumTitle}.'
+      immediate_helptext: 'הרשמתך תבוטל מיידית לאחר האישור.'
+      invalid_message: 'קישור ביטול הרשמה זה אינו תקין או שכבר נעשה בו שימוש. לכל שינוי בהתראות האימייל שלך מ-{forumTitle}, אנא [בדוק את ההגדרות שלך]({settingsLink}).'
+      return_to_forum: 'חזרה אל {forumTitle}'
+      success_message: 'ביטלת בהצלחה את ההרשמה להתראות "{type}" מאת {forumTitle}. אם ברצונך לקבל אותן שוב, אנא [עדכן את ההגדרות שלך]({settingsLink}).'
+      title: 'אישור ביטול הרשמה'
