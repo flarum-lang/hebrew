@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+3.0.13 (2026-12-15)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (393 added).
+
+
+All changes: [3.0.12...3.0.13](https://github.com/flarum-lang/hebrew/compare/3.0.12...3.0.13).
+
+
 3.0.12 (2026-12-14)
 -------------------
 
