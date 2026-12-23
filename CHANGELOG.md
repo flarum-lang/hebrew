@@ -7,7 +7,7 @@ CHANGELOG
 
 **Updated translations for extensions**:
 
-* [`flarum/ai`](https://github.com/flarum/ai) (46 added, 41% complete)
+* [`flarum/ai`](https://github.com/flarum/ai) (154 added, 100% complete)
 
 
 All changes: [3.0.15...3.0.16](https://github.com/flarum-lang/hebrew/compare/3.0.15...3.0.16).
