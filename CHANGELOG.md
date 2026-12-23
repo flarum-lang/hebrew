@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+3.0.15 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (100% complete)
+
+
+All changes: [3.0.14...3.0.15](https://github.com/flarum-lang/hebrew/compare/3.0.14...3.0.15).
+
+
 3.0.14 (2026-12-23)
 -------------------
 
