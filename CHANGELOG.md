@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+3.0.16 (XXXX-XX-XX)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`flarum/ai`](https://github.com/flarum/ai) (46 added, 41% complete)
+
+
+All changes: [3.0.15...3.0.16](https://github.com/flarum-lang/hebrew/compare/3.0.15...3.0.16).
+
+
 3.0.15 (2026-12-23)
 -------------------
 
